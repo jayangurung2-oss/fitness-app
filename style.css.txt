@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+h1 {
+  color: #d4af37;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 15px;
+}
+
+.panel {
+  background: #0a0a0a;
+  border: 1px solid #d4af37;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  color: #d4af37;
+}
+
+td {
+  border: 1px solid #222;
+  padding: 8px;
+}
+
+.sets {
+  color: #d4af37;
+  font-size: 12px;
+}
+
+.check {
+  transform: scale(1.2);
+  accent-color: #d4af37;
+  transition: 0.2s;
+}
+
+.check:checked {
+  box-shadow: 0 0 10px #d4af37, 0 0 20px #fff;
+  transform: scale(1.35);
+}
+
+#map {
+  height: 220px;
+  border-radius: 10px;
+  border: 1px solid #d4af37;
+}
+
+button {
+  background: #d4af37;
+  color: #000;
+  border: none;
+  padding: 6px 10px;
+  margin: 4px;
+  font-weight: bold;
+}

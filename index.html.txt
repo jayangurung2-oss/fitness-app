@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fitness Tracker Pro</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<h1>Fitness Tracker Pro</h1>
+
+<div class="app">
+
+  <!-- WORKOUT -->
+  <div class="panel">
+    <h2>Weekly Workout</h2>
+
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>Workout 1</th>
+        <th>Workout 2</th>
+        <th>Workout 3</th>
+      </tr>
+
+      <tr>
+        <td>Sunday</td>
+        <td>Push-ups<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Squats<br><span class="sets">4 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Plank<br><span class="sets">2 sets</span><br><input type="checkbox" class="check"></td>
+      </tr>
+
+      <tr>
+        <td>Monday</td>
+        <td>Jog<br><span class="sets">20 min</span><br><input type="checkbox" class="check"></td>
+        <td>Lunges<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Crunches<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+      </tr>
+
+      <tr>
+        <td>Tuesday</td>
+        <td>Push-ups<br><span class="sets">4 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Squats<br><span class="sets">4 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Plank<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+      </tr>
+
+      <tr>
+        <td>Wednesday</td>
+        <td>Cardio<br><span class="sets">15 min</span><br><input type="checkbox" class="check"></td>
+        <td>Core<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Stretch<br><span class="sets">10 min</span><br><input type="checkbox" class="check"></td>
+      </tr>
+
+      <tr>
+        <td>Thursday</td>
+        <td>Jump Rope<br><span class="sets">10 min</span><br><input type="checkbox" class="check"></td>
+        <td>Push-ups<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Plank<br><span class="sets">2 sets</span><br><input type="checkbox" class="check"></td>
+      </tr>
+
+      <tr>
+        <td>Friday</td>
+        <td>Running<br><span class="sets">20 min</span><br><input type="checkbox" class="check"></td>
+        <td>Lunges<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+        <td>Crunches<br><span class="sets">3 sets</span><br><input type="checkbox" class="check"></td>
+      </tr>
+
+      <tr>
+        <td>Saturday</td>
+        <td>Full Body<br><span class="sets">Circuit</span><br><input type="checkbox" class="check"></td>
+        <td>Cardio<br><span class="sets">20 min</span><br><input type="checkbox" class="check"></td>
+        <td>Stretch<br><span class="sets">10 min</span><br><input type="checkbox" class="check"></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="panel">
+
+    <h2>Progress</h2>
+    <canvas id="chart"></canvas>
+
+    <h2>Run Tracker</h2>
+
+    <div id="map"></div>
+
+    <p id="runInfo">Ready</p>
+
+    <button onclick="startRun()">Start</button>
+    <button onclick="stopRun()">Stop</button>
+    <button onclick="resetRun()">Reset</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
